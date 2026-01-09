@@ -54,11 +54,3 @@ The strongest link in the entire dataset. Veterinary Science, Zootechnics, and A
 #### 🏛️ Surprising Intersections
 * **Archeologia + Informatyka (Lift 6.22):** High correlation between Archaeology and IT, suggesting a trend towards Digital Archaeology (GIS, 3D modeling).
 * **Sztuka + Archeologia (Lift 6.09):** Strong link between Art Studies and Archaeology.
-
----
-
-## 🚀 How to Run
-
-### Requirements
-```bash
-pip install pandas requests mlxtend
