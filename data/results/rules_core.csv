@@ -1,0 +1,59 @@
+antecedents,consequents,antecedent support,consequent support,support,confidence,lift,representativity,leverage,conviction,zhangs_metric,jaccard,certainty,kulczynski
+"frozenset({'pedagogika', 'nauki biologiczne'})",frozenset({'literaturoznawstwo'}),0.168,0.182,0.161,0.957,5.242,1.0,0.13,18.803,0.972,0.846,0.947,0.918
+"frozenset({'nauki biologiczne', 'literaturoznawstwo'})",frozenset({'historia'}),0.161,0.204,0.161,1.0,4.893,1.0,0.128,inf,0.948,0.786,1.0,0.893
+"frozenset({'nauki biologiczne', 'językoznawstwo'})",frozenset({'historia'}),0.161,0.204,0.161,1.0,4.893,1.0,0.128,inf,0.948,0.786,1.0,0.893
+"frozenset({'nauki biologiczne', 'nauki prawne'})",frozenset({'historia'}),0.153,0.204,0.153,1.0,4.893,1.0,0.122,inf,0.94,0.75,1.0,0.875
+"frozenset({'pedagogika', 'literaturoznawstwo'})",frozenset({'historia'}),0.175,0.204,0.168,0.958,4.689,1.0,0.132,19.095,0.954,0.793,0.948,0.89
+"frozenset({'literaturoznawstwo', 'językoznawstwo'})",frozenset({'historia'}),0.175,0.204,0.168,0.958,4.689,1.0,0.132,19.095,0.954,0.793,0.948,0.89
+"frozenset({'nauki prawne', 'językoznawstwo'})",frozenset({'historia'}),0.168,0.204,0.161,0.957,4.68,1.0,0.126,18.299,0.945,0.759,0.945,0.871
+"frozenset({'pedagogika', 'nauki biologiczne'})",frozenset({'historia'}),0.168,0.204,0.161,0.957,4.68,1.0,0.126,18.299,0.945,0.759,0.945,0.871
+"frozenset({'nauki biologiczne', 'nauki prawne'})",frozenset({'językoznawstwo'}),0.153,0.219,0.153,1.0,4.567,1.0,0.12,inf,0.922,0.7,1.0,0.85
+"frozenset({'nauki biologiczne', 'literaturoznawstwo'})",frozenset({'językoznawstwo'}),0.161,0.219,0.161,1.0,4.567,1.0,0.125,inf,0.93,0.733,1.0,0.867
+"frozenset({'pedagogika', 'literaturoznawstwo'})",frozenset({'językoznawstwo'}),0.175,0.219,0.175,1.0,4.567,1.0,0.137,inf,0.947,0.8,1.0,0.9
+frozenset({'literaturoznawstwo'}),frozenset({'historia'}),0.182,0.204,0.168,0.92,4.501,1.0,0.131,9.945,0.951,0.767,0.899,0.871
+frozenset({'literaturoznawstwo'}),frozenset({'językoznawstwo'}),0.182,0.219,0.175,0.96,4.384,1.0,0.135,19.526,0.944,0.774,0.949,0.88
+"frozenset({'pedagogika', 'nauki biologiczne'})",frozenset({'językoznawstwo'}),0.168,0.219,0.161,0.957,4.368,1.0,0.124,17.964,0.927,0.71,0.944,0.845
+"frozenset({'pedagogika', 'językoznawstwo'})",frozenset({'historia'}),0.197,0.204,0.168,0.852,4.168,1.0,0.128,5.37,0.947,0.719,0.814,0.837
+frozenset({'nauki fizyczne'}),frozenset({'matematyka'}),0.204,0.197,0.168,0.821,4.168,1.0,0.128,4.496,0.955,0.719,0.778,0.837
+"frozenset({'pedagogika', 'nauki prawne'})",frozenset({'historia'}),0.19,0.204,0.161,0.846,4.14,1.0,0.122,5.172,0.936,0.688,0.807,0.816
+"frozenset({'pedagogika', 'nauki prawne'})",frozenset({'językoznawstwo'}),0.19,0.219,0.168,0.885,4.04,1.0,0.126,6.769,0.929,0.697,0.852,0.826
+"frozenset({'inżynieria lądowa, geodezja i transport', 'inżynieria mechaniczna'})","frozenset({'automatyka, elektronika, elektrotechnika i technologie kosmiczne'})",0.197,0.204,0.161,0.815,3.987,1.0,0.12,4.296,0.933,0.667,0.767,0.8
+"frozenset({'inżynieria lądowa, geodezja i transport', 'nauki o zarządzaniu i jakości'})",frozenset({'inżynieria mechaniczna'}),0.168,0.248,0.161,0.957,3.854,1.0,0.119,17.292,0.89,0.629,0.942,0.802
+"frozenset({'pedagogika', 'nauki o polityce i administracji'})",frozenset({'językoznawstwo'}),0.182,0.219,0.153,0.84,3.836,1.0,0.113,4.881,0.904,0.618,0.795,0.77
+"frozenset({'inżynieria lądowa, geodezja i transport'})",frozenset({'inżynieria mechaniczna'}),0.212,0.248,0.197,0.931,3.752,1.0,0.145,10.901,0.93,0.75,0.908,0.863
+frozenset({'językoznawstwo'}),frozenset({'historia'}),0.219,0.204,0.168,0.767,3.751,1.0,0.123,3.41,0.939,0.657,0.707,0.794
+"frozenset({'inżynieria lądowa, geodezja i transport'})","frozenset({'automatyka, elektronika, elektrotechnika i technologie kosmiczne'})",0.212,0.204,0.161,0.759,3.712,1.0,0.117,3.296,0.927,0.629,0.697,0.772
+frozenset({'nauki biologiczne'}),frozenset({'literaturoznawstwo'}),0.241,0.182,0.161,0.667,3.653,1.0,0.117,2.453,0.957,0.611,0.592,0.773
+"frozenset({'literaturoznawstwo', 'historia'})",frozenset({'nauki prawne'}),0.168,0.27,0.161,0.957,3.542,1.0,0.115,16.788,0.862,0.579,0.94,0.776
+"frozenset({'nauki biologiczne', 'literaturoznawstwo'})",frozenset({'nauki prawne'}),0.161,0.27,0.153,0.955,3.534,1.0,0.11,16.058,0.854,0.553,0.938,0.761
+frozenset({'psychologia'}),frozenset({'nauki o polityce i administracji'}),0.175,0.255,0.153,0.875,3.425,1.0,0.109,5.956,0.858,0.553,0.832,0.738
+frozenset({'literaturoznawstwo'}),frozenset({'nauki prawne'}),0.182,0.27,0.168,0.92,3.406,1.0,0.119,9.124,0.864,0.59,0.89,0.771
+"frozenset({'pedagogika', 'literaturoznawstwo'})",frozenset({'nauki prawne'}),0.175,0.27,0.161,0.917,3.394,1.0,0.113,8.759,0.855,0.564,0.886,0.756
+"frozenset({'literaturoznawstwo', 'językoznawstwo'})",frozenset({'nauki prawne'}),0.175,0.27,0.161,0.917,3.394,1.0,0.113,8.759,0.855,0.564,0.886,0.756
+"frozenset({'pedagogika', 'nauki biologiczne'})",frozenset({'nauki prawne'}),0.168,0.27,0.153,0.913,3.381,1.0,0.108,8.394,0.846,0.538,0.881,0.74
+frozenset({'inżynieria mechaniczna'}),"frozenset({'automatyka, elektronika, elektrotechnika i technologie kosmiczne'})",0.248,0.204,0.168,0.676,3.31,1.0,0.117,2.459,0.928,0.59,0.593,0.749
+frozenset({'pedagogika'}),frozenset({'literaturoznawstwo'}),0.292,0.182,0.175,0.6,3.288,1.0,0.122,2.044,0.983,0.585,0.511,0.78
+frozenset({'nauki o polityce i administracji'}),frozenset({'literaturoznawstwo'}),0.255,0.182,0.153,0.6,3.288,1.0,0.107,2.044,0.935,0.538,0.511,0.72
+frozenset({'nauki biologiczne'}),frozenset({'historia'}),0.241,0.204,0.161,0.667,3.262,1.0,0.111,2.387,0.913,0.564,0.581,0.726
+frozenset({'nauki biologiczne'}),frozenset({'matematyka'}),0.241,0.197,0.153,0.636,3.229,1.0,0.106,2.208,0.909,0.538,0.547,0.707
+frozenset({'pedagogika'}),frozenset({'językoznawstwo'}),0.292,0.219,0.197,0.675,3.082,1.0,0.133,2.403,0.954,0.628,0.584,0.788
+frozenset({'nauki o polityce i administracji'}),frozenset({'historia'}),0.255,0.204,0.161,0.629,3.076,1.0,0.108,2.142,0.906,0.537,0.533,0.707
+frozenset({'inżynieria mechaniczna'}),"frozenset({'inżynieria środowiska, górnictwo i energetyka'})",0.248,0.212,0.161,0.647,3.057,1.0,0.108,2.234,0.895,0.537,0.552,0.703
+frozenset({'nauki biologiczne'}),frozenset({'językoznawstwo'}),0.241,0.219,0.161,0.667,3.044,1.0,0.108,2.343,0.885,0.537,0.573,0.7
+frozenset({'nauki prawne'}),frozenset({'historia'}),0.27,0.204,0.168,0.622,3.042,1.0,0.113,2.103,0.92,0.548,0.524,0.722
+frozenset({'pedagogika'}),frozenset({'filozofia'}),0.292,0.175,0.153,0.525,2.997,1.0,0.102,1.736,0.941,0.488,0.424,0.7
+frozenset({'nauki prawne'}),frozenset({'językoznawstwo'}),0.27,0.219,0.168,0.622,2.839,1.0,0.109,2.064,0.887,0.523,0.516,0.694
+frozenset({'pedagogika'}),frozenset({'historia'}),0.292,0.204,0.168,0.575,2.813,1.0,0.108,1.872,0.91,0.511,0.466,0.698
+frozenset({'nauki o polityce i administracji'}),frozenset({'językoznawstwo'}),0.255,0.219,0.153,0.6,2.74,1.0,0.097,1.953,0.853,0.477,0.488,0.65
+frozenset({'nauki o polityce i administracji'}),frozenset({'nauki prawne'}),0.255,0.27,0.182,0.714,2.645,1.0,0.113,2.555,0.835,0.532,0.609,0.695
+frozenset({'inżynieria mechaniczna'}),frozenset({'informatyka techniczna i telekomunikacja'}),0.248,0.255,0.161,0.647,2.533,1.0,0.097,2.109,0.805,0.468,0.526,0.638
+frozenset({'pedagogika'}),frozenset({'nauki o polityce i administracji'}),0.292,0.255,0.182,0.625,2.446,1.0,0.108,1.985,0.835,0.5,0.496,0.67
+frozenset({'pedagogika'}),frozenset({'nauki prawne'}),0.292,0.27,0.19,0.65,2.407,1.0,0.111,2.086,0.826,0.51,0.521,0.676
+frozenset({'pedagogika'}),frozenset({'nauki biologiczne'}),0.292,0.241,0.168,0.575,2.387,1.0,0.098,1.786,0.821,0.46,0.44,0.636
+frozenset({'nauki biologiczne'}),frozenset({'nauki prawne'}),0.241,0.27,0.153,0.636,2.356,1.0,0.088,2.007,0.758,0.429,0.502,0.602
+frozenset({'nauki o polityce i administracji'}),frozenset({'ekonomia i finanse'}),0.255,0.307,0.175,0.686,2.237,1.0,0.097,2.206,0.743,0.453,0.547,0.629
+"frozenset({'inżynieria lądowa, geodezja i transport'})",frozenset({'nauki o zarządzaniu i jakości'}),0.212,0.358,0.168,0.793,2.217,1.0,0.092,3.105,0.696,0.418,0.678,0.631
+frozenset({'ekonomia i finanse'}),frozenset({'nauki prawne'}),0.307,0.27,0.175,0.571,2.116,1.0,0.092,1.703,0.761,0.436,0.413,0.61
+frozenset({'inżynieria mechaniczna'}),frozenset({'nauki o zarządzaniu i jakości'}),0.248,0.358,0.161,0.647,1.809,1.0,0.072,1.82,0.595,0.361,0.451,0.548
+frozenset({'ekonomia i finanse'}),frozenset({'nauki o zarządzaniu i jakości'}),0.307,0.358,0.197,0.643,1.797,1.0,0.087,1.799,0.64,0.422,0.444,0.597
+frozenset({'pedagogika'}),frozenset({'ekonomia i finanse'}),0.292,0.307,0.153,0.525,1.712,1.0,0.064,1.46,0.588,0.344,0.315,0.512
